@@ -7,6 +7,9 @@
   ];
   hardware.usb-modeswitch.enable = true;
 
+  # update bios
+  services.fwupd.enable = true;
+ 
   networking.hostName = "laptop";
   hardware.enableAllFirmware = true;
   hardware.enableRedistributableFirmware = true;
