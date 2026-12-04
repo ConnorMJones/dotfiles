@@ -9,6 +9,7 @@
 
     shellInit = ''
       fish_add_path ~/.local/bin
+      set -g fish_autosuggestion_enabled 0
 
       function sh
           if test (count $argv) -eq 0
