@@ -65,6 +65,7 @@
             ./modules/decor/stylix.nix
             ./modules/decor/fonts-cjk.nix
             ./modules/input-methods.nix
+            ./modules/tablet.nix
             ./modules/nvidia.nix
             ./modules/gnome.nix
             ./modules/xserver.nix
