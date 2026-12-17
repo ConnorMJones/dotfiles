@@ -12,11 +12,6 @@
     pictures = "$HOME/pictures";
     videos = "$HOME/videos";
     templates = "$HOME";
-
-    extraConfig = {
-      XDG_PROJECTS_DIR = "$HOME/projects";
-      XDG_READING_DIR = "$HOME/reading";
-    };
   };
 
   home.file.".local/state/bash/.keep".text = "";

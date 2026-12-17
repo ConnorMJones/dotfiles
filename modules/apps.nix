@@ -5,7 +5,7 @@
     ./apps/steam.nix
     ./apps/calibre.nix
     ./apps/1password.nix
-    ./apps/video-editing.nix
+    #./apps/video-editing.nix
     ./browsers/firefox.nix
     ./browsers/chrome.nix
   ];

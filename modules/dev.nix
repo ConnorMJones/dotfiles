@@ -7,20 +7,12 @@
     ./dev/claude.nix
     ./dev/codex.nix
     ./dev/antigrav.nix
-    ./dev/opencode.nix
   ];
   environment.variables.EDITOR = "hx";
 
   programs = {
     git = {
       enable = true;
-    };
-    vscode = {
-      enable = true;
-      extensions = with pkgs.vscode-extensions; [
-        yzhang.markdown-all-in-one
-        jnoortheen.nix-ide
-      ];
     };
   };
 
@@ -41,7 +33,6 @@
     nixd
     p7zip
     helix
-    gitui
     nvtopPackages.full
     ripgrep
     ripgrep-all
